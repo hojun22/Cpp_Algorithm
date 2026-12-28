@@ -1,0 +1,40 @@
+# 빌드 결과물
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+*.idb
+*.out
+*.lib
+*.dll
+*.exp
+*.a
+*.so
+*.dylib
+*.gch
+*.pch
+
+# 디버그/임시 파일
+*.log
+*.tmp
+*.stackdump
+
+# Visual Studio
+.vs/
+*.sln.docstates
+*.user
+*.suo
+x64/
+x86/
+Debug/
+Release/
+
+# IDE 설정
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
